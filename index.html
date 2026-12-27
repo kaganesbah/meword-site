@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>meword · Destek</title>
+<style>
+  :root { --bg: #f7f7ff; --card: #ffffff; --text: #1f1d33; --muted: #625f7d; --accent: #665cd1; --line: #e2dffa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d0d17; --card: #1a1a29; --text: #ecebfa; --muted: #a5a2c2; --accent: #9e94ff; --line: #2b2942; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  header { display: flex; align-items: center; gap: 12px; }
+  header .mark { font-size: 32px; }
+  h1 { font-size: 28px; margin: 0; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  .muted { color: var(--muted); font-size: 14px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; margin-top: 16px; }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; margin: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p, details ol, details ul { margin: 10px 0 2px; }
+  a { color: var(--accent); }
+  .contact { font-size: 18px; font-weight: 600; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
+</style>
+</head>
+<body>
+<main>
+  <header><span class="mark">🧠</span><h1>meword Destek</h1></header>
+  <p class="muted">Kilit ekranında kelime öğrenme · <a href="privacy.html">Gizlilik Politikası</a> · <a href="#english">English</a></p>
+
+  <div class="card">
+    <p>Bir sorun mu var ya da önerin mi var? Yaz:</p>
+    <p class="contact"><a href="mailto:watermine.support@gmail.com">watermine.support@gmail.com</a></p>
+    <p class="muted">Konuya "meword" yaz; iPhone modelini, iOS sürümünü ve meword'de Ayarlar → Sürüm'deki numarayı da ekle.</p>
+  </div>
+
+  <h2>Sık sorulanlar</h2>
+
+  <details>
+    <summary>Widget'ı kilit ekranına nasıl eklerim?</summary>
+    <ol>
+      <li>Kilit ekranında boş bir yere basılı tut.</li>
+      <li><strong>Özelleştir</strong>'e, sonra <strong>Kilit Ekranı</strong>'na dokun.</li>
+      <li>Saatin altındaki widget alanına dokun ve listeden <strong>meword</strong>'ü seç.</li>
+      <li>İstediğin genişliğe göre ekle:
+        <ul>
+          <li><strong>Yarım:</strong> Kelime</li>
+          <li><strong>3/4:</strong> Kelime · büyük ve ✓ ↻</li>
+          <li><strong>Tam:</strong> Kelime · büyük ve Ayrıntı</li>
+        </ul>
+      </li>
+    </ol>
+    <p>Aynı adımlar uygulamada Ayarlar → <strong>Kilit ekranı kurulum rehberi</strong>'nde önizlemeyle birlikte var.</p>
+  </details>
+
+  <details>
+    <summary>✓ ve ↻ ne yapar?</summary>
+    <p><strong>✓ Bir daha gösterme:</strong> kelime Öğrendiklerim listesine geçer ve bir daha gelmez. Geri almak için Öğrendiklerim'de kelimeyi sola kaydır → <strong>Havuza geri al</strong>.</p>
+    <p><strong>↻ Sonraki:</strong> sıradaki kelimeye geçer; bu kelime 2–3 gün sonra yeniden gelir.</p>
+  </details>
+
+  <details>
+    <summary>Kelime ne sıklıkla değişir?</summary>
+    <p>Ayarlar'dan seçersin: saatte bir, 2 saatte bir ya da 5 dakikada bir. Widget'ların ne zaman yenileneceğine son olarak iOS karar verir, küçük gecikmeler olabilir.</p>
+  </details>
+
+  <details>
+    <summary>Okunuşları kapatabilir miyim?</summary>
+    <p>Evet: Ayarlar → <strong>Okunuşu göster</strong>.</p>
+  </details>
+
+  <details>
+    <summary>Kelimeler çok kolay ya da çok zor</summary>
+    <p>Ayarlar → <strong>Zorluk seviyesi</strong>'nden A1–C1 arasında istediklerini seç. Seçtiğin seviyeler karışık gelir.</p>
+  </details>
+
+  <hr id="english">
+
+  <div lang="en">
+  <header><span class="mark">🧠</span><h1>meword Support</h1></header>
+  <div class="card">
+    <p>Questions or feedback? Email <a href="mailto:watermine.support@gmail.com">watermine.support@gmail.com</a>. Please put "meword" in the subject and include your iPhone model, iOS version and the app version (Ayarlar → Sürüm).</p>
+  </div>
+  <ul>
+    <li><strong>Language:</strong> the app's interface is in Turkish. You can learn English, Spanish, German, French or Italian words.</li>
+    <li><strong>Add the Lock Screen widget:</strong> touch and hold the Lock Screen → Customize → Lock Screen → tap the widget area → meword.</li>
+    <li><strong>✓ (Bir daha gösterme):</strong> never show this word again. Undo it by swiping left on the word in <em>Öğrendiklerim</em>.</li>
+    <li><strong>↻ (Sonraki):</strong> go to the next word; this one comes back in 2–3 days.</li>
+    <li><strong>How often words change, levels and pronunciation:</strong> set them in <em>Ayarlar</em> (Settings).</li>
+  </ul>
+  <p>See also the <a href="privacy.html#english">Privacy Policy</a>.</p>
+  </div>
+</main>
+</body>
+</html>
